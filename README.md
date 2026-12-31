@@ -2,13 +2,17 @@
 
 Your Claude Code session and weekly limits, always visible in the Mac menu bar.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/dark.png">
-  <img src="images/light.png" width="260" alt="Menu bar meter with two bars: Session 23%, Week 41%">
-</picture>
-<img src="images/warning.png" width="260" alt="The same meter with an orange bar at 82% and a red bar at 97%">
+In the menu bar:
 
-(Example numbers.)
+<img src="images/menubar.png" width="352" alt="Mac menu bar showing two small bars: Session 23%, and Week 83% in orange">
+
+In Claude Code:
+
+<img src="images/statusline.png" width="640" alt="Claude Code status line: Session 23%, resets 11:20 p.m. Week 83%, resets Thursday 1:00 p.m.">
+
+Close to a limit (drawn with example numbers):
+
+<img src="images/warning.png" width="260" alt="The meter with an orange bar at 82% and a red bar at 97%">
 
 - **Menu bar:** two bars that turn orange at 80% and red at 95%. Click for reset times.
 - **Status line:** the same limits and how full your context is, inside Claude Code. If you already have a status line, yours stays.
